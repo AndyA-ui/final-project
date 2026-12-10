@@ -826,7 +826,7 @@ section #testimonials {
 }
 .testimonials__img,
 .testimonials__description {
-  width: 50%;
+  width: 55%;
 }
 .testimonials__description {
   display: flex;
@@ -1188,6 +1188,7 @@ footer {
   }
   .testimonials__img {
     width: 40%;
+    object-fit: cover;
   }
   .testimonials__description {
     width: calc(100% - 40%);
